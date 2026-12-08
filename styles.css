@@ -220,18 +220,9 @@ a:focus-visible {
   font-size: 0.86rem;
 }
 
-.whereabouts[hidden] {
-  display: none;
-}
-
 .whereabouts svg {
   flex: none;
   color: var(--accent);
-}
-
-.whereabouts .where-time::before {
-  content: "\00b7";
-  margin: 0 5px 0 1px;
 }
 
 .contact-block {
